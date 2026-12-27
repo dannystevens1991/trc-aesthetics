@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trc Aesthetics | Natural Aesthetics Clinic</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF8F5',
+            sand: '#EFEAE3',
+            taupe: '#D8CEC2',
+            gold: '#A68E6E',
+            charcoal: '#2C2825',
+            muted: '#6E665E',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-cream text-charcoal font-sans antialiased selection:bg-taupe selection:text-charcoal">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-taupe/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 sm:py-4 flex flex-wrap items-center justify-between gap-3">
+      <a href="#" class="flex items-center gap-3 group">
+        <img src="logo.png" alt="TRC Clinic Logo" class="w-12 h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 rounded-full object-cover border border-gold/60 shrink-0" />
+        <div>
+          <span class="block font-serif text-2xl sm:text-3xl md:text-4xl tracking-wide leading-none">Trc Aesthetics</span>
+          <span class="block text-[10px] sm:text-xs uppercase tracking-[0.18em] sm:tracking-[0.22em] text-muted mt-1">Private Aesthetic Clinic</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-widest text-muted">
+        <a href="#treatments" class="hover:text-charcoal transition-colors">Treatments</a>
+        <a href="#about" class="hover:text-charcoal transition-colors">About Me</a>
+        <a href="#reviews" class="hover:text-charcoal transition-colors">Reviews</a>
+        <a href="#faq" class="hover:text-charcoal transition-colors">FAQ</a>
+        <a href="#contact" class="hover:text-charcoal transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-3 w-full sm:w-auto justify-between sm:justify-end">
+        <!-- Social Icons -->
+        <div class="flex items-center gap-2">
+          <a href="https://www.facebook.com/p/Trc-Aesthetics-61596298134055/?googsrc=ai-uk"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Trc Aesthetics on Facebook"
+             class="w-9 h-9 rounded-full border border-taupe flex items-center justify-center text-charcoal hover:border-gold hover:text-gold transition-colors">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M22 12.06C22 6.505 17.523 2 12 2S2 6.505 2 12.06c0 5.022 3.657 9.184 8.438 9.94v-7.03H7.898v-2.91h2.54V9.845c0-2.522 1.492-3.915 3.777-3.915 1.094 0 2.238.197 2.238.197v2.476h-1.26c-1.243 0-1.63.775-1.63 1.57v1.887h2.773l-.443 2.91h-2.33V22c4.78-.756 8.437-4.918 8.437-9.94z"/>
+            </svg>
+          </a>
+
+          <a href="https://www.instagram.com/p/Dg-wJZdIW7G/?__d=1*&googsrc=ai-uk"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Trc Aesthetics on Instagram"
+             class="w-9 h-9 rounded-full border border-taupe flex items-center justify-center text-charcoal hover:border-gold hover:text-gold transition-colors">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a3.999 3.999 0 1 1 0-7.998 3.999 3.999 0 0 1 0 7.998zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+            </svg>
+          </a>
+        </div>
+
+        <a href="https://wa.me/447492752552?text=Hi%20Trc%20Aesthetics%2C%20I%20am%20interested%20in%20treatments.%20Could%20I%20please%20have%20more%20information%3F"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="bg-charcoal text-cream px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-[11px] sm:text-xs uppercase tracking-widest font-medium hover:bg-gold transition-colors whitespace-nowrap">
+          Enquire on WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative max-w-6xl mx-auto px-4 sm:px-6 py-10 md:py-24 grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+    <div>
+      <p class="text-xs uppercase tracking-[0.25em] text-gold mb-4">Subtle &bull; Balanced &bull; Bespoke</p>
+      <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl leading-tight font-medium text-charcoal mb-6">
+        Refined aesthetics tailored to your natural features.
+      </h1>
+      <p class="text-muted leading-relaxed mb-8 max-w-lg">
+        Offering bespoke non-surgical facial treatments in a calm, private setting. Every journey begins with an honest consultation focused on safety, balance, and natural-looking results.
+      </p>
+      <div class="flex flex-wrap gap-3 sm:gap-4">
+        <a href="#treatments"
+           class="bg-charcoal text-cream px-6 sm:px-7 py-3.5 rounded-full text-xs uppercase tracking-widest hover:bg-gold transition-colors">
+          View Treatments
+        </a>
+        <a href="https://wa.me/447492752552?text=Hi%20Trc%20Aesthetics%2C%20I%20am%20interested%20in%20treatments.%20Could%20I%20please%20have%20more%20information%3F"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="border border-charcoal text-charcoal px-6 sm:px-7 py-3.5 rounded-full text-xs uppercase tracking-widest hover:bg-sand transition-colors">
+          Message on WhatsApp
+        </a>
+      </div>
+      <p class="text-[11px] text-muted mt-6">
+        Strictly 18+ only &bull; Valid photo ID &amp; consultation required prior to all injectable treatments.
+      </p>
+    </div>
+
+    <div class="relative">
+      <div class="aspect-[4/5] overflow-hidden">
+        <img src="preview1.png"
+             alt="Trc Aesthetics treatment"
+             class="w-full h-full object-cover mix-blend-multiply" />
+      </div>
+    </div>
+  </section>
+
+  <!-- TREATMENTS -->
+  <section id="treatments" class="bg-sand/50 py-16 md:py-20 border-y border-taupe/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12 md:mb-14">
+        <p class="text-xs uppercase tracking-[0.25em] text-gold mb-2">Treatment Menu</p>
+        <h2 class="font-serif text-3xl sm:text-4xl text-charcoal mb-4">Treatments &amp; Pricing</h2>
+        <p class="text-sm text-muted leading-relaxed">
+          All prices shown are guide starting prices and inclusive of consultation. Exact treatment plans are tailored following a face-to-face assessment.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 md:gap-8">
+        <!-- Anti-Wrinkle & Targeted -->
+        <article class="bg-cream rounded-2xl overflow-hidden border border-taupe/40 flex flex-col">
+          <div class="aspect-[4/3] bg-taupe/30 overflow-hidden">
+            <img src="treatment-antiwrinkle.jpg"
+                 alt="Anti-wrinkle treatment at Trc Aesthetics"
+                 class="w-full h-full object-cover object-bottom" />
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <div class="flex justify-between items-baseline gap-2 mb-2">
+              <h3 class="font-serif text-2xl text-charcoal">Anti-Wrinkle Injections</h3>
+              <span class="text-sm font-medium text-gold shrink-0">From &pound;130</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed mb-6">
+              Consultation-led treatments designed to soften dynamic expression lines and address targeted concerns for a refreshed, natural look.
+            </p>
+            <ul class="text-xs text-muted space-y-2 mb-6 border-t border-taupe/40 pt-4 flex-1">
+              <li class="flex justify-between gap-2"><span>Anti-Wrinkle (1 Area)</span><span class="text-charcoal font-medium shrink-0">&pound;130</span></li>
+              <li class="flex justify-between gap-2"><span>Anti-Wrinkle (2 Areas)</span><span class="text-charcoal font-medium shrink-0">&pound;150</span></li>
+              <li class="flex justify-between gap-2"><span>Anti-Wrinkle Face (3 Areas)</span><span class="text-charcoal font-medium shrink-0">&pound;180</span></li>
+              <li class="flex justify-between gap-2"><span>Gummy Smile</span><span class="text-charcoal font-medium shrink-0">&pound;130</span></li>
+              <li class="flex justify-between gap-2"><span>Lip Flip</span><span class="text-charcoal font-medium shrink-0">&pound;130</span></li>
+              <li class="flex justify-between gap-2"><span>Bunny Lines</span><span class="text-charcoal font-medium shrink-0">&pound;130</span></li>
+              <li class="flex justify-between gap-2"><span>Smokers Lines</span><span class="text-charcoal font-medium shrink-0">&pound;150</span></li>
+              <li class="flex justify-between gap-2"><span>Teeth Grinding</span><span class="text-charcoal font-medium shrink-0">&pound;225</span></li>
+              <li class="flex justify-between gap-2"><span>Sweat Reduction</span><span class="text-charcoal font-medium shrink-0">&pound;250</span></li>
+            </ul>
+            <a href="https://wa.me/447492752552?text=Hi%20Trc%20Aesthetics%2C%20I%20am%20interested%20in%20Anti-Wrinkle%20Injections.%20Could%20I%20please%20have%20more%20information%3F"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-block text-center border border-charcoal text-charcoal py-2.5 rounded-full text-xs uppercase tracking-widest hover:bg-charcoal hover:text-cream transition-colors">
+              Click to Enquire
+            </a>
+          </div>
+        </article>
+
+        <!-- Dermal Fillers -->
+        <article class="bg-cream rounded-2xl overflow-hidden border border-taupe/40 flex flex-col">
+          <div class="aspect-[4/3] bg-taupe/30 overflow-hidden">
+            <img src="treatment-filler.jpg"
+                 alt="Lip filler treatment at Trc Aesthetics"
+                 class="w-full h-full object-cover object-center" />
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <div class="flex justify-between items-baseline gap-2 mb-2">
+              <h3 class="font-serif text-2xl text-charcoal">Dermal Fillers</h3>
+              <span class="text-sm font-medium text-gold shrink-0">From &pound;100</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed mb-6">
+              Subtle hyaluronic acid enhancements designed to restore gentle volume, hydration, and harmony to lips, cheeks, or jawline.
+            </p>
+            <ul class="text-xs text-muted space-y-2 mb-6 border-t border-taupe/40 pt-4 flex-1">
+              <li class="flex justify-between gap-2"><span>Lip Filler (0.5ml)</span><span class="text-charcoal font-medium shrink-0">&pound;100</span></li>
+              <li class="flex justify-between gap-2"><span>Lip Filler (1ml)</span><span class="text-charcoal font-medium shrink-0">&pound;140</span></li>
+              <li class="flex justify-between gap-2"><span>Jaw Filler (1.1ml)</span><span class="text-charcoal font-medium shrink-0">&pound;150</span></li>
+              <li class="flex justify-between gap-2"><span>Cheek Filler (1.1ml)</span><span class="text-charcoal font-medium shrink-0">&pound;150</span></li>
+            </ul>
+            <a href="https://wa.me/447492752552?text=Hi%20Trc%20Aesthetics%2C%20I%20am%20interested%20in%20Dermal%20Fillers.%20Could%20I%20please%20have%20more%20information%3F"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-block text-center border border-charcoal text-charcoal py-2.5 rounded-full text-xs uppercase tracking-widest hover:bg-charcoal hover:text-cream transition-colors">
+              Click to Enquire
+            </a>
+          </div>
+        </article>
+
+        <!-- Skin Boosters -->
+        <article class="bg-cream rounded-2xl overflow-hidden border border-taupe/40 flex flex-col">
+          <div class="aspect-[4/3] bg-taupe/30 overflow-hidden">
+            <img src="treatment-skinboosters.jpg"
+                 alt="Skin booster treatment at Trc Aesthetics"
+                 class="w-full h-full object-cover object-center" />
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <div class="flex justify-between items-baseline gap-2 mb-2">
+              <h3 class="font-serif text-2xl text-charcoal">Skin Boosters</h3>
+              <span class="text-sm font-medium text-gold shrink-0">From &pound;220</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed mb-6">
+              Deep hydration treatments aimed at improving skin texture, radiance, and elasticity for a healthy, luminous complexion.
+            </p>
+            <ul class="text-xs text-muted space-y-2 mb-6 border-t border-taupe/40 pt-4 flex-1">
+              <li class="flex justify-between gap-2"><span>Skin Boosters &ndash; Profhilo</span><span class="text-charcoal font-medium shrink-0">&pound;220</span></li>
+              <li class="flex justify-between gap-2"><span>Consultation Only</span><span class="text-charcoal font-medium shrink-0">Complimentary</span></li>
+            </ul>
+            <a href="https://wa.me/447492752552?text=Hi%20Trc%20Aesthetics%2C%20I%20am%20interested%20in%20Skin%20Boosters.%20Could%20I%20please%20have%20more%20information%3F"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-block text-center border border-charcoal text-charcoal py-2.5 rounded-full text-xs uppercase tracking-widest hover:bg-charcoal hover:text-cream transition-colors">
+              Click to Enquire
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME -->
+  <section id="about" class="max-w-5xl mx-auto px-4 sm:px-6 py-16 md:py-20 grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+    <div class="aspect-square rounded-2xl overflow-hidden bg-sand border border-taupe/40">
+      <img src="practitioner.png"
+           alt="Thomas Carmichael - TRC Clinic Practitioner"
+           class="w-full h-full object-cover object-top" />
+    </div>
+    <div>
+      <p class="text-xs uppercase tracking-[0.25em] text-gold mb-2">About Me</p>
+      <h2 class="font-serif text-3xl sm:text-4xl text-charcoal mb-5">Your Practitioner</h2>
+      <p class="text-muted leading-relaxed mb-4">
+        Hello, my name is <strong class="text-charcoal font-medium">Thomas</strong> &mdash; welcome to <strong class="text-charcoal font-medium">Trc Aesthetics</strong>. My ethos is simple: enhancing your natural beauty while keeping your comfort, safety, and confidence at the heart of every appointment.
+      </p>
+      <p class="text-muted leading-relaxed mb-5">
+        Operating from a private, appointment-only home clinic based in Liverpool, I take the time to listen carefully to your goals so we can create a calm, unhurried experience tailored specifically to you.
+      </p>
+      <p class="text-sm text-charcoal font-medium mb-6">
+        Message now for a free consultation, or feel free to get in touch if you have any questions.
+      </p>
+      <div class="flex flex-wrap gap-2.5 sm:gap-3 text-xs uppercase tracking-wider text-charcoal mb-6">
+        <span class="px-4 py-2 rounded-full bg-sand border border-taupe/50">Fully Insured</span>
+        <span class="px-4 py-2 rounded-full bg-sand border border-taupe/50">1-to-1 Private Clinic</span>
+        <span class="px-4 py-2 rounded-full bg-sand border border-taupe/50">18+ Only</span>
+      </div>
+      <a href="https://wa.me/447492752552?text=Hi%20Thomas%2C%20I%20would%20like%20to%20book%20a%20free%20consultation%20or%20ask%20a%20question%20about%20treatments."
+         target="_blank"
+         rel="noopener noreferrer"
+         class="inline-block bg-charcoal text-cream px-6 py-3 rounded-full text-xs uppercase tracking-widest hover:bg-gold transition-colors">
+        Message for a Free Consultation
+      </a>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="bg-cream py-16 md:py-20 border-t border-taupe/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <p class="text-xs uppercase tracking-[0.25em] text-gold mb-2">5-Star Feedback</p>
+        <h2 class="font-serif text-3xl sm:text-4xl text-charcoal mb-3">Client Reviews</h2>
+        <p class="text-sm text-muted leading-relaxed">
+          Real feedback from verified Trc Aesthetics clients.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Review 1 -->
+        <article class="bg-sand/40 rounded-2xl border border-taupe/40 p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="text-gold text-sm tracking-widest mb-4" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="font-serif text-xl sm:text-2xl text-charcoal leading-relaxed mb-6">
+              &ldquo;Thank you for my lip filler and lip flip &mdash; just the right amount. Such a perfect combination. Cannot wait to try Russian style!&rdquo;
+            </p>
+          </div>
+          <p class="text-xs uppercase tracking-widest text-muted border-t border-taupe/40 pt-4">
+            Verified Client &bull; Lip Enhancement
+          </p>
+        </article>
+
+        <!-- Review 2 -->
+        <article class="bg-sand/40 rounded-2xl border border-taupe/40 p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="text-gold text-sm tracking-widest mb-4" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="font-serif text-xl sm:text-2xl text-charcoal leading-relaxed mb-6">
+              &ldquo;Thank you so much! My skin has never been better &mdash; already can&rsquo;t wait for my next session.&rdquo;
+            </p>
+          </div>
+          <p class="text-xs uppercase tracking-widest text-muted border-t border-taupe/40 pt-4">
+            Verified Client &bull; Skin Treatments
+          </p>
+        </article>
+
+        <!-- Review 3 -->
+        <article class="bg-sand/40 rounded-2xl border border-taupe/40 p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="text-gold text-sm tracking-widest mb-4" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="font-serif text-xl sm:text-2xl text-charcoal leading-relaxed mb-6">
+              &ldquo;Love my skin boosters &mdash; my skin is so dewy and glowing as well. 1 million percent recommend!&rdquo;
+            </p>
+          </div>
+          <p class="text-xs uppercase tracking-widest text-muted border-t border-taupe/40 pt-4">
+            Verified Client &bull; Skin Boosters
+          </p>
+        </article>
+
+        <!-- Review 4 -->
+        <article class="bg-sand/40 rounded-2xl border border-taupe/40 p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="text-gold text-sm tracking-widest mb-4" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="font-serif text-xl sm:text-2xl text-charcoal leading-relaxed mb-6">
+              &ldquo;Absolutely love my anti-wrinkle treatment &mdash; my skin is smooth and glowing! The best I&rsquo;ve had for a very long time!&rdquo;
+            </p>
+          </div>
+          <p class="text-xs uppercase tracking-widest text-muted border-t border-taupe/40 pt-4">
+            Verified Client &bull; Anti-Wrinkle Treatment
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-sand/40 py-16 md:py-20 border-t border-taupe/40">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10 md:mb-12">
+        <p class="text-xs uppercase tracking-[0.25em] text-gold mb-2">Good to Know</p>
+        <h2 class="font-serif text-3xl sm:text-4xl text-charcoal">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="space-y-4">
+        <details class="bg-cream rounded-xl border border-taupe/40 p-5 group">
+          <summary class="font-serif text-lg sm:text-xl cursor-pointer list-none flex justify-between items-center gap-3">
+            How do I book an appointment?
+            <span class="text-gold text-2xl group-open:rotate-45 transition-transform shrink-0">+</span>
+          </summary>
+          <p class="text-sm text-muted leading-relaxed mt-3">
+            Simply click any WhatsApp button or message us on social media with the treatment you are interested in. We will arrange a consultation to discuss your goals and suitability.
+          </p>
+        </details>
+
+        <details class="bg-cream rounded-xl border border-taupe/40 p-5 group">
+          <summary class="font-serif text-lg sm:text-xl cursor-pointer list-none flex justify-between items-center gap-3">
+            Where is the clinic located?
+            <span class="text-gold text-2xl group-open:rotate-45 transition-transform shrink-0">+</span>
+          </summary>
+          <p class="text-sm text-muted leading-relaxed mt-3">
+            Trc Aesthetics operates from a private, appointment-only home clinic based in Liverpool. To protect client privacy and safety, the exact address and parking directions are shared privately via WhatsApp once your consultation booking is confirmed. Walk-ins are not accepted.
+          </p>
+        </details>
+
+        <details class="bg-cream rounded-xl border border-taupe/40 p-5 group">
+          <summary class="font-serif text-lg sm:text-xl cursor-pointer list-none flex justify-between items-center gap-3">
+            Are there age restrictions?
+            <span class="text-gold text-2xl group-open:rotate-45 transition-transform shrink-0">+</span>
+          </summary>
+          <p class="text-sm text-muted leading-relaxed mt-3">
+            Yes. In accordance with UK law, all injectable aesthetic treatments are strictly for clients aged 18 and over. Valid photographic ID may be requested at your appointment.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEGAL FOOTER -->
+  <footer id="contact" class="bg-charcoal text-cream/90 py-14 pb-24 sm:pb-14">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-3 gap-10 pb-10 border-b border-cream/15">
+      <div>
+        <h3 class="font-serif text-2xl text-cream mb-2">Trc Aesthetics</h3>
+        <p class="text-xs text-cream/70 leading-relaxed mb-3">
+          Thomas Carmichael trading as Trc Aesthetics<br />
+          Sole Trader &bull; 
+        </p>
+        <p class="text-xs text-cream/70 leading-relaxed">
+          <strong class="text-cream/90 font-medium">Registered Correspondence Address:</strong><br />
+          
+        </p>
+        <p class="text-[11px] text-cream/55 mt-2">
+          Private home clinic in Liverpool. Full address &amp; access details provided upon confirmed booking.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-xs uppercase tracking-widest text-gold mb-4">Direct Contact</h4>
+        <ul class="text-sm text-cream/80 space-y-2.5">
+          <li>
+        
+            </a>
+          </li>
+          <li>
+            Phone / WhatsApp:
+            <a href="https://wa.me/447492752552" target="_blank" rel="noopener noreferrer" class="underline hover:text-gold transition-colors">
+              07123 456789
+            </a>
+          </li>
+          <li class="pt-2 flex flex-wrap gap-4 text-xs uppercase tracking-widest">
+            <a href="https://www.instagram.com/p/Dg-wJZdIW7G/?__d=1*&googsrc=ai-uk" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">Instagram</a>
+            <a href="https://www.facebook.com/p/Trc-Aesthetics-61596298134055/?googsrc=ai-uk" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">Facebook</a>
+            
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-xs uppercase tracking-widest text-gold mb-4">Compliance &amp; Policies</h4>
+        <p class="text-xs text-cream/70 leading-relaxed mb-4">
+          All injectable treatments are strictly for adults aged 18+. A consultation is required prior to treatment. This website sets no tracking cookies and does not store personal data.
+        </p>
+        <button onclick="document.getElementById('privacyModal').classList.remove('hidden')"
+                class="text-xs uppercase tracking-widest underline text-cream hover:text-gold transition-colors">
+          Privacy Notice
+        </button>
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-6 flex flex-col sm:flex-row justify-between items-center text-[11px] text-cream/55 gap-2">
+      <p>&copy; <span id="year"></span> Trc Aesthetics. All rights reserved.</p>
+      <p>Strictly 18+ &bull; Valid Photo ID Required</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/447492752552?text=Hi%20Trc%20Aesthetics%2C%20I%20am%20interested%20in%20treatments.%20Could%20I%20please%20have%20more%20information%3F"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Chat on WhatsApp"
+     class="fixed bottom-5 right-5 z-40 bg-charcoal text-cream px-5 py-3 rounded-full shadow-lg border border-gold/50 text-xs uppercase tracking-widest hover:bg-gold transition-colors flex items-center gap-2">
+    <span>WhatsApp Us</span>
+  </a>
+
+  <!-- PRIVACY MODAL -->
+  <div id="privacyModal" class="hidden fixed inset-0 z-50 bg-charcoal/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-cream text-charcoal max-w-lg w-full rounded-2xl p-6 sm:p-8 max-h-[85vh] overflow-y-auto shadow-xl border border-taupe">
+      <div class="flex justify-between items-start mb-4">
+        <h3 class="font-serif text-3xl">Privacy Notice</h3>
+        <button onclick="document.getElementById('privacyModal').classList.add('hidden')"
+                class="text-2xl text-muted hover:text-charcoal leading-none">&times;</button>
+      </div>
+      <div class="text-xs text-muted space-y-3 leading-relaxed">
+        <p><strong class="text-charcoal">Data Controller:</strong> Thomas Carmichael trading as Trc Aesthetics. Contact: hello@trcaesthetics.co.uk.</p>
+        <p><strong class="text-charcoal">Website Data:</strong> This website is purely informational. It does not include contact forms, user accounts, or tracking cookies, and does not collect or store visitor data directly.</p>
+        <p><strong class="text-charcoal">WhatsApp &amp; Social Media Enquiries:</strong> When you choose to message us via WhatsApp, Instagram, Facebook, or email, we receive your name, contact details, and any enquiry information you share in order to arrange consultations and appointments.</p>
+        <p><strong class="text-charcoal">Appointment Location &amp; Security:</strong> To protect client privacy and safety, our precise home clinic address and arrival instructions are issued directly via WhatsApp or email only once a consultation booking has been confirmed. We do not accept walk-in appointments.</p>
+        <p><strong class="text-charcoal">Record Retention &amp; Rights:</strong> Any clinical consultation records collected for treatments are stored securely and retained in line with UK clinical guidance (generally up to 8 years). Under UK GDPR you have the right to request access, correction, or raise a concern with the Information Commissioner’s Office (ICO) at ico.org.uk.</p>
+      </div>
+      <button onclick="document.getElementById('privacyModal').classList.add('hidden')"
+              class="mt-6 w-full bg-charcoal text-cream py-2.5 rounded-full text-xs uppercase tracking-widest hover:bg-gold transition-colors">
+        Close
+      </button>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
